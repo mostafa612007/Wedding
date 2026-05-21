@@ -1,0 +1,78 @@
+/* style.css - Minimal custom CSS for wedding invitation */
+
+body {
+    /* Main readable font for body text */
+    font-family: 'Lora', serif;
+    background-color: #fdfcfb !important; /* Soft, warm off-white background */
+    color: #333;
+}
+
+/* Elegant font for names and headings */
+.names-font {
+    font-family: 'Great Vibes', cursive;
+}
+
+/* Hero section background */
+.hero-bg {
+    /* High-quality, romantic Unsplash image */
+    background-image: url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=2070'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Parallax effect */
+}
+
+/* Dark overlay to make white text pop on the hero image */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.45);
+    z-index: 1;
+}
+
+.tracking-wide {
+    letter-spacing: 0.25em;
+}
+
+/* Primary theme color: warm bronze/gold */
+.text-primary-wedding {
+    color: #9c7b56; 
+}
+
+/* Message section light background variation */
+.message-section {
+    background-color: #faf6f0;
+}
+
+/* Customizing Bootstrap buttons to match the theme */
+.custom-btn {
+    background-color: #9c7b56;
+    border-color: #9c7b56;
+    transition: all 0.3s ease;
+}
+
+.custom-btn:hover {
+    background-color: #7d6244;
+    border-color: #7d6244;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(156, 123, 86, 0.3);
+}
+
+/* Customizing input focus states for theme consistency */
+.form-control:focus {
+    background-color: #fff !important;
+    border-color: #9c7b56 !important;
+    box-shadow: 0 0 0 0.25rem rgba(156, 123, 86, 0.25) !important;
+}
+
+.form-check-input:checked {
+    background-color: #9c7b56;
+    border-color: #9c7b56;
+}
+
+.form-check-input:focus {
+    border-color: #9c7b56;
+    box-shadow: 0 0 0 0.25rem rgba(156, 123, 86, 0.25);
+}
